@@ -1,0 +1,4246 @@
+{
+  "schema_version": 1,
+  "animation_format": "animated_webp",
+  "workout_guide_sequence": [
+    1,
+    2,
+    3,
+    2
+  ],
+  "workout_guide_duration_ms": [
+    450,
+    300,
+    450,
+    300
+  ],
+  "exercises": [
+    {
+      "id": "workout-guide:exercise-bench-press",
+      "source_id": "exercise-bench-press",
+      "source": "workout-guide",
+      "name": "Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-incline-bench-press",
+      "source_id": "exercise-incline-bench-press",
+      "source": "workout-guide",
+      "name": "Incline Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/incline-bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-incline-dumbbell-press",
+      "source_id": "exercise-incline-dumbbell-press",
+      "source": "workout-guide",
+      "name": "Incline Dumbbell Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/incline-dumbbell-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-bench-press",
+      "source_id": "exercise-dumbbell-bench-press",
+      "source": "workout-guide",
+      "name": "Dumbbell Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-decline-bench-press",
+      "source_id": "exercise-decline-bench-press",
+      "source": "workout-guide",
+      "name": "Decline Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/decline-bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-machine-chest-press",
+      "source_id": "exercise-machine-chest-press",
+      "source": "workout-guide",
+      "name": "Machine Chest Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/machine-chest-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pec-deck",
+      "source_id": "exercise-pec-deck",
+      "source": "workout-guide",
+      "name": "Pec Deck",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pec-deck.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-fly",
+      "source_id": "exercise-cable-fly",
+      "source": "workout-guide",
+      "name": "Cable Fly",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-fly.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-push-up",
+      "source_id": "exercise-push-up",
+      "source": "workout-guide",
+      "name": "Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-push-up",
+      "source_id": "exercise-weighted-push-up",
+      "source": "workout-guide",
+      "name": "Weighted Push-up",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-overhead-press",
+      "source_id": "exercise-overhead-press",
+      "source": "workout-guide",
+      "name": "Overhead Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/overhead-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-dumbbell-press",
+      "source_id": "exercise-seated-dumbbell-press",
+      "source": "workout-guide",
+      "name": "Dumbbell Seated Shoulder Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-dumbbell-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-arnold-press",
+      "source_id": "exercise-arnold-press",
+      "source": "workout-guide",
+      "name": "Arnold Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/arnold-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lateral-raise",
+      "source_id": "exercise-lateral-raise",
+      "source": "workout-guide",
+      "name": "Lateral Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lateral-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-lateral-raise",
+      "source_id": "exercise-cable-lateral-raise",
+      "source": "workout-guide",
+      "name": "Cable Lateral Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-lateral-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-front-raise",
+      "source_id": "exercise-front-raise",
+      "source": "workout-guide",
+      "name": "Front Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/front-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-rear-delt-fly",
+      "source_id": "exercise-rear-delt-fly",
+      "source": "workout-guide",
+      "name": "Rear Delt Fly",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/rear-delt-fly.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-pec-deck",
+      "source_id": "exercise-reverse-pec-deck",
+      "source": "workout-guide",
+      "name": "Reverse Pec Deck",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-pec-deck.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-face-pull",
+      "source_id": "exercise-face-pull",
+      "source": "workout-guide",
+      "name": "Face Pull",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/face-pull.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-upright-row",
+      "source_id": "exercise-upright-row",
+      "source": "workout-guide",
+      "name": "Upright Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/upright-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-deadlift",
+      "source_id": "exercise-deadlift",
+      "source": "workout-guide",
+      "name": "Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-romanian-deadlift",
+      "source_id": "exercise-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-barbell-row",
+      "source_id": "exercise-barbell-row",
+      "source": "workout-guide",
+      "name": "Barbell Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/barbell-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-t-bar-row",
+      "source_id": "exercise-t-bar-row",
+      "source": "workout-guide",
+      "name": "T-Bar Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/t-bar-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-bent-over-row",
+      "source_id": "exercise-dumbbell-bent-over-row",
+      "source": "workout-guide",
+      "name": "Dumbbell Bent Over Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-bent-over-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-one-arm-dumbbell-row",
+      "source_id": "exercise-one-arm-dumbbell-row",
+      "source": "workout-guide",
+      "name": "One-Arm Dumbbell Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/one-arm-dumbbell-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-chest-supported-row",
+      "source_id": "exercise-chest-supported-row",
+      "source": "workout-guide",
+      "name": "Chest Supported Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/chest-supported-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-row",
+      "source_id": "exercise-seated-row",
+      "source": "workout-guide",
+      "name": "Seated Cable Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-machine-row",
+      "source_id": "exercise-machine-row",
+      "source": "workout-guide",
+      "name": "Machine Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/machine-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lat-pulldown",
+      "source_id": "exercise-lat-pulldown",
+      "source": "workout-guide",
+      "name": "Lat Pulldown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lat-pulldown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-close-grip-lat-pulldown",
+      "source_id": "exercise-close-grip-lat-pulldown",
+      "source": "workout-guide",
+      "name": "Close-Grip Lat Pulldown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/close-grip-lat-pulldown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-straight-arm-pulldown",
+      "source_id": "exercise-straight-arm-pulldown",
+      "source": "workout-guide",
+      "name": "Straight-Arm Pulldown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/straight-arm-pulldown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pull-up",
+      "source_id": "exercise-pull-up",
+      "source": "workout-guide",
+      "name": "Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-assisted-pull-up",
+      "source_id": "exercise-assisted-pull-up",
+      "source": "workout-guide",
+      "name": "Assisted Pull-up",
+      "language": "en",
+      "exercise_type": "assisted_bodyweight",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/assisted-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-pull-up",
+      "source_id": "exercise-weighted-pull-up",
+      "source": "workout-guide",
+      "name": "Weighted Pull-up",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-chin-up",
+      "source_id": "exercise-chin-up",
+      "source": "workout-guide",
+      "name": "Chin-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/chin-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-shrug",
+      "source_id": "exercise-shrug",
+      "source": "workout-guide",
+      "name": "Barbell Shrug",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/shrug.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-squat",
+      "source_id": "exercise-squat",
+      "source": "workout-guide",
+      "name": "Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-front-squat",
+      "source_id": "exercise-front-squat",
+      "source": "workout-guide",
+      "name": "Front Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/front-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hack-squat",
+      "source_id": "exercise-hack-squat",
+      "source": "workout-guide",
+      "name": "Hack Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hack-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-leg-press",
+      "source_id": "exercise-leg-press",
+      "source": "workout-guide",
+      "name": "Leg Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/leg-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bulgarian-split-squat",
+      "source_id": "exercise-bulgarian-split-squat",
+      "source": "workout-guide",
+      "name": "Bulgarian Split Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bulgarian-split-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-walking-lunge",
+      "source_id": "exercise-walking-lunge",
+      "source": "workout-guide",
+      "name": "Walking Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/walking-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-step-up",
+      "source_id": "exercise-step-up",
+      "source": "workout-guide",
+      "name": "Step-Up",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/step-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-leg-extension",
+      "source_id": "exercise-leg-extension",
+      "source": "workout-guide",
+      "name": "Leg Extension",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/leg-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-leg-curl",
+      "source_id": "exercise-leg-curl",
+      "source": "workout-guide",
+      "name": "Leg Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/leg-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-leg-curl",
+      "source_id": "exercise-seated-leg-curl",
+      "source": "workout-guide",
+      "name": "Seated Leg Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-leg-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hip-thrust",
+      "source_id": "exercise-hip-thrust",
+      "source": "workout-guide",
+      "name": "Hip Thrust",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hip-thrust.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-glute-bridge",
+      "source_id": "exercise-glute-bridge",
+      "source": "workout-guide",
+      "name": "Glute Bridge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/glute-bridge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-good-morning",
+      "source_id": "exercise-good-morning",
+      "source": "workout-guide",
+      "name": "Good Morning",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/good-morning.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-standing-calf-raise",
+      "source_id": "exercise-standing-calf-raise",
+      "source": "workout-guide",
+      "name": "Standing Calf Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/standing-calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-calf-raise",
+      "source_id": "exercise-seated-calf-raise",
+      "source": "workout-guide",
+      "name": "Seated Calf Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bicep-curl",
+      "source_id": "exercise-bicep-curl",
+      "source": "workout-guide",
+      "name": "Bicep Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bicep-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hammer-curl",
+      "source_id": "exercise-hammer-curl",
+      "source": "workout-guide",
+      "name": "Hammer Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hammer-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-preacher-curl",
+      "source_id": "exercise-preacher-curl",
+      "source": "workout-guide",
+      "name": "Preacher Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/preacher-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-curl",
+      "source_id": "exercise-cable-curl",
+      "source": "workout-guide",
+      "name": "Cable Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-curl",
+      "source_id": "exercise-reverse-curl",
+      "source": "workout-guide",
+      "name": "Reverse Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wrist-curl",
+      "source_id": "exercise-wrist-curl",
+      "source": "workout-guide",
+      "name": "Wrist Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wrist-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-tricep-pushdown",
+      "source_id": "exercise-tricep-pushdown",
+      "source": "workout-guide",
+      "name": "Tricep Pushdown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/tricep-pushdown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-overhead-tricep-extension",
+      "source_id": "exercise-overhead-tricep-extension",
+      "source": "workout-guide",
+      "name": "Overhead Tricep Extension",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/overhead-tricep-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-skull-crusher",
+      "source_id": "exercise-skull-crusher",
+      "source": "workout-guide",
+      "name": "Skull Crusher",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/skull-crusher.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-close-grip-bench-press",
+      "source_id": "exercise-close-grip-bench-press",
+      "source": "workout-guide",
+      "name": "Close-Grip Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/close-grip-bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dip",
+      "source_id": "exercise-dip",
+      "source": "workout-guide",
+      "name": "Dip",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-assisted-dip",
+      "source_id": "exercise-assisted-dip",
+      "source": "workout-guide",
+      "name": "Assisted Dip",
+      "language": "en",
+      "exercise_type": "assisted_bodyweight",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/assisted-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-plank",
+      "source_id": "exercise-plank",
+      "source": "workout-guide",
+      "name": "Plank",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/plank.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-side-plank",
+      "source_id": "exercise-side-plank",
+      "source": "workout-guide",
+      "name": "Side Plank",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/side-plank.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hanging-leg-raise",
+      "source_id": "exercise-hanging-leg-raise",
+      "source": "workout-guide",
+      "name": "Hanging Leg Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hanging-leg-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-crunch",
+      "source_id": "exercise-cable-crunch",
+      "source": "workout-guide",
+      "name": "Cable Crunch",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-crunch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-ab-wheel",
+      "source_id": "exercise-ab-wheel",
+      "source": "workout-guide",
+      "name": "Ab Wheel Rollout",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/ab-wheel.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-running",
+      "source_id": "exercise-running",
+      "source": "workout-guide",
+      "name": "Running",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/running.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-walking",
+      "source_id": "exercise-walking",
+      "source": "workout-guide",
+      "name": "Walking",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/walking.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cycling",
+      "source_id": "exercise-cycling",
+      "source": "workout-guide",
+      "name": "Cycling",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cycling.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-rowing",
+      "source_id": "exercise-rowing",
+      "source": "workout-guide",
+      "name": "Rowing",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/rowing.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-stair-climber",
+      "source_id": "exercise-stair-climber",
+      "source": "workout-guide",
+      "name": "Stair Climber",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/stair-climber.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-fly",
+      "source_id": "exercise-dumbbell-fly",
+      "source": "workout-guide",
+      "name": "Dumbbell Fly",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-fly.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-incline-cable-fly",
+      "source_id": "exercise-incline-cable-fly",
+      "source": "workout-guide",
+      "name": "Incline Cable Fly",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/incline-cable-fly.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-decline-dumbbell-press",
+      "source_id": "exercise-decline-dumbbell-press",
+      "source": "workout-guide",
+      "name": "Decline Dumbbell Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/decline-dumbbell-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-bench-press",
+      "source_id": "exercise-smith-machine-bench-press",
+      "source": "workout-guide",
+      "name": "Smith Machine Bench Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-bench-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-landmine-press",
+      "source_id": "exercise-landmine-press",
+      "source": "workout-guide",
+      "name": "Landmine Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/landmine-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-chest-dip",
+      "source_id": "exercise-chest-dip",
+      "source": "workout-guide",
+      "name": "Chest Dip",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/chest-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-dip",
+      "source_id": "exercise-weighted-dip",
+      "source": "workout-guide",
+      "name": "Weighted Dip",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-machine-shoulder-press",
+      "source_id": "exercise-machine-shoulder-press",
+      "source": "workout-guide",
+      "name": "Machine Shoulder Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/machine-shoulder-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-standing-dumbbell-press",
+      "source_id": "exercise-standing-dumbbell-press",
+      "source": "workout-guide",
+      "name": "Standing Dumbbell Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/standing-dumbbell-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-push-press",
+      "source_id": "exercise-push-press",
+      "source": "workout-guide",
+      "name": "Push Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/push-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-machine-lateral-raise",
+      "source_id": "exercise-machine-lateral-raise",
+      "source": "workout-guide",
+      "name": "Machine Lateral Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/machine-lateral-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-front-raise",
+      "source_id": "exercise-cable-front-raise",
+      "source": "workout-guide",
+      "name": "Cable Front Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-front-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-plate-front-raise",
+      "source_id": "exercise-plate-front-raise",
+      "source": "workout-guide",
+      "name": "Plate Front Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/plate-front-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bent-over-rear-delt-raise",
+      "source_id": "exercise-bent-over-rear-delt-raise",
+      "source": "workout-guide",
+      "name": "Bent-Over Rear Delt Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bent-over-rear-delt-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-rear-delt-fly",
+      "source_id": "exercise-cable-rear-delt-fly",
+      "source": "workout-guide",
+      "name": "Cable Rear Delt Fly",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-rear-delt-fly.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pendlay-row",
+      "source_id": "exercise-pendlay-row",
+      "source": "workout-guide",
+      "name": "Pendlay Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pendlay-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-inverted-row",
+      "source_id": "exercise-inverted-row",
+      "source": "workout-guide",
+      "name": "Inverted Row",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/inverted-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-meadows-row",
+      "source_id": "exercise-meadows-row",
+      "source": "workout-guide",
+      "name": "Meadows Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/meadows-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-arm-cable-row",
+      "source_id": "exercise-single-arm-cable-row",
+      "source": "workout-guide",
+      "name": "Single-Arm Cable Row",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-arm-cable-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wide-grip-lat-pulldown",
+      "source_id": "exercise-wide-grip-lat-pulldown",
+      "source": "workout-guide",
+      "name": "Wide-Grip Lat Pulldown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wide-grip-lat-pulldown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-neutral-grip-pull-up",
+      "source_id": "exercise-neutral-grip-pull-up",
+      "source": "workout-guide",
+      "name": "Neutral-Grip Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/neutral-grip-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-assisted-chin-up",
+      "source_id": "exercise-assisted-chin-up",
+      "source": "workout-guide",
+      "name": "Assisted Chin-up",
+      "language": "en",
+      "exercise_type": "assisted_bodyweight",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/assisted-chin-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-chin-up",
+      "source_id": "exercise-weighted-chin-up",
+      "source": "workout-guide",
+      "name": "Weighted Chin-up",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-chin-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-rack-pull",
+      "source_id": "exercise-rack-pull",
+      "source": "workout-guide",
+      "name": "Rack Pull",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/rack-pull.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-back-extension",
+      "source_id": "exercise-back-extension",
+      "source": "workout-guide",
+      "name": "Back Extension",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/back-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-shrug",
+      "source_id": "exercise-dumbbell-shrug",
+      "source": "workout-guide",
+      "name": "Dumbbell Shrug",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-shrug.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-goblet-squat",
+      "source_id": "exercise-goblet-squat",
+      "source": "workout-guide",
+      "name": "Goblet Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/goblet-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-squat",
+      "source_id": "exercise-smith-machine-squat",
+      "source": "workout-guide",
+      "name": "Smith Machine Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-belt-squat",
+      "source_id": "exercise-belt-squat",
+      "source": "workout-guide",
+      "name": "Belt Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/belt-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-sumo-deadlift",
+      "source_id": "exercise-sumo-deadlift",
+      "source": "workout-guide",
+      "name": "Sumo Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/sumo-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-trap-bar-deadlift",
+      "source_id": "exercise-trap-bar-deadlift",
+      "source": "workout-guide",
+      "name": "Trap Bar Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/trap-bar-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lying-leg-curl",
+      "source_id": "exercise-lying-leg-curl",
+      "source": "workout-guide",
+      "name": "Lying Leg Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lying-leg-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-nordic-hamstring-curl",
+      "source_id": "exercise-nordic-hamstring-curl",
+      "source": "workout-guide",
+      "name": "Nordic Hamstring Curl",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/nordic-hamstring-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-leg-romanian-deadlift",
+      "source_id": "exercise-single-leg-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Single-Leg Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-leg-romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-lunge",
+      "source_id": "exercise-reverse-lunge",
+      "source": "workout-guide",
+      "name": "Reverse Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-split-squat",
+      "source_id": "exercise-split-squat",
+      "source": "workout-guide",
+      "name": "Split Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/split-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-kickback",
+      "source_id": "exercise-cable-kickback",
+      "source": "workout-guide",
+      "name": "Cable Kickback",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-kickback.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hip-abduction-machine",
+      "source_id": "exercise-hip-abduction-machine",
+      "source": "workout-guide",
+      "name": "Hip Abduction Machine",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hip-abduction-machine.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-leg-glute-bridge",
+      "source_id": "exercise-single-leg-glute-bridge",
+      "source": "workout-guide",
+      "name": "Single-Leg Glute Bridge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-leg-glute-bridge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-barbell-glute-bridge",
+      "source_id": "exercise-barbell-glute-bridge",
+      "source": "workout-guide",
+      "name": "Barbell Glute Bridge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/barbell-glute-bridge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-glute-bridge",
+      "source_id": "exercise-dumbbell-glute-bridge",
+      "source": "workout-guide",
+      "name": "Dumbbell Glute Bridge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-glute-bridge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-hip-thrust",
+      "source_id": "exercise-dumbbell-hip-thrust",
+      "source": "workout-guide",
+      "name": "Dumbbell Hip Thrust",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-hip-thrust.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-hip-thrust",
+      "source_id": "exercise-smith-machine-hip-thrust",
+      "source": "workout-guide",
+      "name": "Smith Machine Hip Thrust",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-hip-thrust.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-romanian-deadlift",
+      "source_id": "exercise-smith-machine-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Smith Machine Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-romanian-deadlift",
+      "source_id": "exercise-dumbbell-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Dumbbell Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-kettlebell-romanian-deadlift",
+      "source_id": "exercise-kettlebell-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Kettlebell Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/kettlebell-romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-pull-through",
+      "source_id": "exercise-cable-pull-through",
+      "source": "workout-guide",
+      "name": "Cable Pull-Through",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-pull-through.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-machine-glute-kickback",
+      "source_id": "exercise-machine-glute-kickback",
+      "source": "workout-guide",
+      "name": "Machine Glute Kickback",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/machine-glute-kickback.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-standing-hip-abduction",
+      "source_id": "exercise-cable-standing-hip-abduction",
+      "source": "workout-guide",
+      "name": "Cable Standing Hip Abduction",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-standing-hip-abduction.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-standing-hip-adduction",
+      "source_id": "exercise-cable-standing-hip-adduction",
+      "source": "workout-guide",
+      "name": "Cable Standing Hip Adduction",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-standing-hip-adduction.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hip-adduction-machine",
+      "source_id": "exercise-hip-adduction-machine",
+      "source": "workout-guide",
+      "name": "Hip Adduction Machine",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hip-adduction-machine.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-bulgarian-split-squat",
+      "source_id": "exercise-smith-machine-bulgarian-split-squat",
+      "source": "workout-guide",
+      "name": "Smith Machine Bulgarian Split Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-bulgarian-split-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-reverse-lunge",
+      "source_id": "exercise-smith-machine-reverse-lunge",
+      "source": "workout-guide",
+      "name": "Smith Machine Reverse Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-reverse-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-smith-machine-split-squat",
+      "source_id": "exercise-smith-machine-split-squat",
+      "source": "workout-guide",
+      "name": "Smith Machine Split Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/smith-machine-split-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-heel-elevated-goblet-squat",
+      "source_id": "exercise-heel-elevated-goblet-squat",
+      "source": "workout-guide",
+      "name": "Heel-Elevated Goblet Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/heel-elevated-goblet-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-sumo-squat",
+      "source_id": "exercise-dumbbell-sumo-squat",
+      "source": "workout-guide",
+      "name": "Dumbbell Sumo Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-sumo-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-sumo-deadlift",
+      "source_id": "exercise-dumbbell-sumo-deadlift",
+      "source": "workout-guide",
+      "name": "Dumbbell Sumo Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-sumo-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-front-foot-elevated-split-squat",
+      "source_id": "exercise-front-foot-elevated-split-squat",
+      "source": "workout-guide",
+      "name": "Front-Foot Elevated Split Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/front-foot-elevated-split-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-deficit-reverse-lunge",
+      "source_id": "exercise-deficit-reverse-lunge",
+      "source": "workout-guide",
+      "name": "Deficit Reverse Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/deficit-reverse-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-lateral-lunge",
+      "source_id": "exercise-dumbbell-lateral-lunge",
+      "source": "workout-guide",
+      "name": "Dumbbell Lateral Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-lateral-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-curtsy-lunge",
+      "source_id": "exercise-dumbbell-curtsy-lunge",
+      "source": "workout-guide",
+      "name": "Dumbbell Curtsy Lunge",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-curtsy-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-landmine-squat",
+      "source_id": "exercise-landmine-squat",
+      "source": "workout-guide",
+      "name": "Landmine Squat",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/landmine-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-landmine-romanian-deadlift",
+      "source_id": "exercise-landmine-romanian-deadlift",
+      "source": "workout-guide",
+      "name": "Landmine Romanian Deadlift",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/landmine-romanian-deadlift.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-kettlebell-swing",
+      "source_id": "exercise-kettlebell-swing",
+      "source": "workout-guide",
+      "name": "Kettlebell Swing",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/kettlebell-swing.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-glute-focused-back-extension",
+      "source_id": "exercise-glute-focused-back-extension",
+      "source": "workout-guide",
+      "name": "Glute-Focused Back Extension",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/glute-focused-back-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-hyperextension",
+      "source_id": "exercise-reverse-hyperextension",
+      "source": "workout-guide",
+      "name": "Reverse Hyperextension",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-hyperextension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-donkey-calf-raise",
+      "source_id": "exercise-donkey-calf-raise",
+      "source": "workout-guide",
+      "name": "Donkey Calf Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/donkey-calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-leg-press-calf-raise",
+      "source_id": "exercise-leg-press-calf-raise",
+      "source": "workout-guide",
+      "name": "Leg Press Calf Raise",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/leg-press-calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wall-sit",
+      "source_id": "exercise-wall-sit",
+      "source": "workout-guide",
+      "name": "Wall Sit",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wall-sit.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-jump-squat",
+      "source_id": "exercise-jump-squat",
+      "source": "workout-guide",
+      "name": "Jump Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/jump-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-incline-dumbbell-curl",
+      "source_id": "exercise-incline-dumbbell-curl",
+      "source": "workout-guide",
+      "name": "Incline Dumbbell Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/incline-dumbbell-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-concentration-curl",
+      "source_id": "exercise-concentration-curl",
+      "source": "workout-guide",
+      "name": "Concentration Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/concentration-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-ez-bar-curl",
+      "source_id": "exercise-ez-bar-curl",
+      "source": "workout-guide",
+      "name": "EZ-Bar Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/ez-bar-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-spider-curl",
+      "source_id": "exercise-spider-curl",
+      "source": "workout-guide",
+      "name": "Spider Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/spider-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-rope-hammer-curl",
+      "source_id": "exercise-rope-hammer-curl",
+      "source": "workout-guide",
+      "name": "Rope Hammer Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/rope-hammer-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-drag-curl",
+      "source_id": "exercise-drag-curl",
+      "source": "workout-guide",
+      "name": "Drag Curl",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/drag-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-rope-tricep-pushdown",
+      "source_id": "exercise-rope-tricep-pushdown",
+      "source": "workout-guide",
+      "name": "Rope Tricep Pushdown",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/rope-tricep-pushdown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-skull-crusher",
+      "source_id": "exercise-dumbbell-skull-crusher",
+      "source": "workout-guide",
+      "name": "Two Dumbbell Skullcrusher",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-skull-crusher.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-dumbbell-skullcrusher",
+      "source_id": "exercise-single-dumbbell-skullcrusher",
+      "source": "workout-guide",
+      "name": "Single Dumbbell Skullcrusher",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-dumbbell-skullcrusher.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-overhead-tricep-extension",
+      "source_id": "exercise-dumbbell-overhead-tricep-extension",
+      "source": "workout-guide",
+      "name": "Dumbbell Overhead Tricep Extension",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-overhead-tricep-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-arm-dumbbell-tricep-extension",
+      "source_id": "exercise-single-arm-dumbbell-tricep-extension",
+      "source": "workout-guide",
+      "name": "Single Arm Dumbbell Tricep Extension",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-arm-dumbbell-tricep-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bench-dip",
+      "source_id": "exercise-bench-dip",
+      "source": "workout-guide",
+      "name": "Bench Dip",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bench-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-tricep-kickback",
+      "source_id": "exercise-tricep-kickback",
+      "source": "workout-guide",
+      "name": "Tricep Kickback",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/tricep-kickback.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wrist-extension",
+      "source_id": "exercise-wrist-extension",
+      "source": "workout-guide",
+      "name": "Wrist Extension",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wrist-extension.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-farmer-carry",
+      "source_id": "exercise-farmer-carry",
+      "source": "workout-guide",
+      "name": "Farmer Carry",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/farmer-carry.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-crunch",
+      "source_id": "exercise-crunch",
+      "source": "workout-guide",
+      "name": "Crunch",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/crunch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-crunch",
+      "source_id": "exercise-reverse-crunch",
+      "source": "workout-guide",
+      "name": "Reverse Crunch",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-crunch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-russian-twist",
+      "source_id": "exercise-russian-twist",
+      "source": "workout-guide",
+      "name": "Russian Twist",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/russian-twist.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bicycle-crunch",
+      "source_id": "exercise-bicycle-crunch",
+      "source": "workout-guide",
+      "name": "Bicycle Crunch",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bicycle-crunch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-mountain-climber",
+      "source_id": "exercise-mountain-climber",
+      "source": "workout-guide",
+      "name": "Mountain Climber",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/mountain-climber.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dead-bug",
+      "source_id": "exercise-dead-bug",
+      "source": "workout-guide",
+      "name": "Dead Bug",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dead-bug.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bird-dog",
+      "source_id": "exercise-bird-dog",
+      "source": "workout-guide",
+      "name": "Bird Dog",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bird-dog.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pallof-press",
+      "source_id": "exercise-pallof-press",
+      "source": "workout-guide",
+      "name": "Pallof Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pallof-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-woodchop",
+      "source_id": "exercise-cable-woodchop",
+      "source": "workout-guide",
+      "name": "Cable Woodchop",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-woodchop.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-half-kneeling-pallof-press",
+      "source_id": "exercise-half-kneeling-pallof-press",
+      "source": "workout-guide",
+      "name": "Half-Kneeling Pallof Press",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/half-kneeling-pallof-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cable-pallof-hold",
+      "source_id": "exercise-cable-pallof-hold",
+      "source": "workout-guide",
+      "name": "Cable Pallof Hold",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cable-pallof-hold.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hanging-knee-raise",
+      "source_id": "exercise-hanging-knee-raise",
+      "source": "workout-guide",
+      "name": "Hanging Knee Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hanging-knee-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-captains-chair-knee-raise",
+      "source_id": "exercise-captains-chair-knee-raise",
+      "source": "workout-guide",
+      "name": "Captain's Chair Knee Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/captains-chair-knee-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-decline-sit-up",
+      "source_id": "exercise-decline-sit-up",
+      "source": "workout-guide",
+      "name": "Decline Sit-Up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/decline-sit-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-crunch",
+      "source_id": "exercise-weighted-crunch",
+      "source": "workout-guide",
+      "name": "Weighted Crunch",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-crunch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-weighted-russian-twist",
+      "source_id": "exercise-weighted-russian-twist",
+      "source": "workout-guide",
+      "name": "Weighted Russian Twist",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/weighted-russian-twist.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dumbbell-side-bend",
+      "source_id": "exercise-dumbbell-side-bend",
+      "source": "workout-guide",
+      "name": "Dumbbell Side Bend",
+      "language": "en",
+      "exercise_type": "weight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dumbbell-side-bend.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-elliptical",
+      "source_id": "exercise-elliptical",
+      "source": "workout-guide",
+      "name": "Elliptical",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/elliptical.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-swimming",
+      "source_id": "exercise-swimming",
+      "source": "workout-guide",
+      "name": "Swimming",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/swimming.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-jump-rope",
+      "source_id": "exercise-jump-rope",
+      "source": "workout-guide",
+      "name": "Jump Rope",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/jump-rope.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-assault-bike",
+      "source_id": "exercise-assault-bike",
+      "source": "workout-guide",
+      "name": "Assault Bike",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/assault-bike.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-skierg",
+      "source_id": "exercise-skierg",
+      "source": "workout-guide",
+      "name": "SkiErg",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/skierg.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hiking",
+      "source_id": "exercise-hiking",
+      "source": "workout-guide",
+      "name": "Hiking",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hiking.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-treadmill-incline-walk",
+      "source_id": "exercise-treadmill-incline-walk",
+      "source": "workout-guide",
+      "name": "Treadmill Incline Walk",
+      "language": "en",
+      "exercise_type": "distance_duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/treadmill-incline-walk.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-battle-ropes",
+      "source_id": "exercise-battle-ropes",
+      "source": "workout-guide",
+      "name": "Battle Ropes",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/battle-ropes.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-incline-push-up",
+      "source_id": "exercise-incline-push-up",
+      "source": "workout-guide",
+      "name": "Incline Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/incline-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-knee-push-up",
+      "source_id": "exercise-knee-push-up",
+      "source": "workout-guide",
+      "name": "Knee Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/knee-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wide-push-up",
+      "source_id": "exercise-wide-push-up",
+      "source": "workout-guide",
+      "name": "Wide Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wide-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-diamond-push-up",
+      "source_id": "exercise-diamond-push-up",
+      "source": "workout-guide",
+      "name": "Diamond Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/diamond-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-decline-push-up",
+      "source_id": "exercise-decline-push-up",
+      "source": "workout-guide",
+      "name": "Decline Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/decline-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pike-push-up",
+      "source_id": "exercise-pike-push-up",
+      "source": "workout-guide",
+      "name": "Pike Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pike-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-feet-elevated-pike-push-up",
+      "source_id": "exercise-feet-elevated-pike-push-up",
+      "source": "workout-guide",
+      "name": "Feet-Elevated Pike Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/feet-elevated-pike-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-archer-push-up",
+      "source_id": "exercise-archer-push-up",
+      "source": "workout-guide",
+      "name": "Archer Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/archer-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-typewriter-push-up",
+      "source_id": "exercise-typewriter-push-up",
+      "source": "workout-guide",
+      "name": "Typewriter Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/typewriter-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-explosive-push-up",
+      "source_id": "exercise-explosive-push-up",
+      "source": "workout-guide",
+      "name": "Explosive Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/explosive-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hindu-push-up",
+      "source_id": "exercise-hindu-push-up",
+      "source": "workout-guide",
+      "name": "Hindu Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hindu-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-scapular-push-up",
+      "source_id": "exercise-scapular-push-up",
+      "source": "workout-guide",
+      "name": "Scapular Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/scapular-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-push-up-shoulder-tap",
+      "source_id": "exercise-push-up-shoulder-tap",
+      "source": "workout-guide",
+      "name": "Push-up Shoulder Tap",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/push-up-shoulder-tap.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wall-push-up",
+      "source_id": "exercise-wall-push-up",
+      "source": "workout-guide",
+      "name": "Wall Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wall-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wall-walk",
+      "source_id": "exercise-wall-walk",
+      "source": "workout-guide",
+      "name": "Wall Walk",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wall-walk.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wall-handstand-push-up",
+      "source_id": "exercise-wall-handstand-push-up",
+      "source": "workout-guide",
+      "name": "Wall Handstand Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wall-handstand-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-handstand-push-up",
+      "source_id": "exercise-handstand-push-up",
+      "source": "workout-guide",
+      "name": "Handstand Push-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/handstand-push-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-chair-dip",
+      "source_id": "exercise-chair-dip",
+      "source": "workout-guide",
+      "name": "Chair Dip",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/chair-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-doorway-row",
+      "source_id": "exercise-doorway-row",
+      "source": "workout-guide",
+      "name": "Doorway Row",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/doorway-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-towel-row",
+      "source_id": "exercise-towel-row",
+      "source": "workout-guide",
+      "name": "Towel Row",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/towel-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-prone-y-raise",
+      "source_id": "exercise-prone-y-raise",
+      "source": "workout-guide",
+      "name": "Prone Y Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/prone-y-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-prone-t-raise",
+      "source_id": "exercise-prone-t-raise",
+      "source": "workout-guide",
+      "name": "Prone T Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/prone-t-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-superman",
+      "source_id": "exercise-superman",
+      "source": "workout-guide",
+      "name": "Superman",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/superman.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-superman-hold",
+      "source_id": "exercise-superman-hold",
+      "source": "workout-guide",
+      "name": "Superman Hold",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/superman-hold.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-reverse-snow-angel",
+      "source_id": "exercise-reverse-snow-angel",
+      "source": "workout-guide",
+      "name": "Reverse Snow Angel",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/reverse-snow-angel.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dead-hang",
+      "source_id": "exercise-dead-hang",
+      "source": "workout-guide",
+      "name": "Dead Hang",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dead-hang.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-active-hang",
+      "source_id": "exercise-active-hang",
+      "source": "workout-guide",
+      "name": "Active Hang",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/active-hang.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-scapular-pull-up",
+      "source_id": "exercise-scapular-pull-up",
+      "source": "workout-guide",
+      "name": "Scapular Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/scapular-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-negative-pull-up",
+      "source_id": "exercise-negative-pull-up",
+      "source": "workout-guide",
+      "name": "Negative Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/negative-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-commando-pull-up",
+      "source_id": "exercise-commando-pull-up",
+      "source": "workout-guide",
+      "name": "Commando Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/commando-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-l-sit-pull-up",
+      "source_id": "exercise-l-sit-pull-up",
+      "source": "workout-guide",
+      "name": "L-Sit Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/l-sit-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-towel-pull-up",
+      "source_id": "exercise-towel-pull-up",
+      "source": "workout-guide",
+      "name": "Towel Pull-up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/towel-pull-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bodyweight-squat",
+      "source_id": "exercise-bodyweight-squat",
+      "source": "workout-guide",
+      "name": "Bodyweight Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bodyweight-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-pistol-squat",
+      "source_id": "exercise-pistol-squat",
+      "source": "workout-guide",
+      "name": "Pistol Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/pistol-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-assisted-pistol-squat",
+      "source_id": "exercise-assisted-pistol-squat",
+      "source": "workout-guide",
+      "name": "Assisted Pistol Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/assisted-pistol-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-shrimp-squat",
+      "source_id": "exercise-shrimp-squat",
+      "source": "workout-guide",
+      "name": "Shrimp Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/shrimp-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cossack-squat",
+      "source_id": "exercise-cossack-squat",
+      "source": "workout-guide",
+      "name": "Cossack Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cossack-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-sissy-squat",
+      "source_id": "exercise-sissy-squat",
+      "source": "workout-guide",
+      "name": "Sissy Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/sissy-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-forward-lunge",
+      "source_id": "exercise-forward-lunge",
+      "source": "workout-guide",
+      "name": "Forward Lunge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/forward-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lateral-lunge",
+      "source_id": "exercise-lateral-lunge",
+      "source": "workout-guide",
+      "name": "Lateral Lunge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lateral-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-curtsy-lunge",
+      "source_id": "exercise-curtsy-lunge",
+      "source": "workout-guide",
+      "name": "Curtsy Lunge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/curtsy-lunge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-skater-squat",
+      "source_id": "exercise-skater-squat",
+      "source": "workout-guide",
+      "name": "Skater Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/skater-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-leg-box-squat",
+      "source_id": "exercise-single-leg-box-squat",
+      "source": "workout-guide",
+      "name": "Single-Leg Box Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-leg-box-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-step-down",
+      "source_id": "exercise-step-down",
+      "source": "workout-guide",
+      "name": "Step-Down",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/step-down.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-calf-raise",
+      "source_id": "exercise-calf-raise",
+      "source": "workout-guide",
+      "name": "Calf Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-single-leg-calf-raise",
+      "source_id": "exercise-single-leg-calf-raise",
+      "source": "workout-guide",
+      "name": "Single-Leg Calf Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/single-leg-calf-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-glute-bridge-march",
+      "source_id": "exercise-glute-bridge-march",
+      "source": "workout-guide",
+      "name": "Glute Bridge March",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/glute-bridge-march.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-frog-pump",
+      "source_id": "exercise-frog-pump",
+      "source": "workout-guide",
+      "name": "Frog Pump",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/frog-pump.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-donkey-kick",
+      "source_id": "exercise-donkey-kick",
+      "source": "workout-guide",
+      "name": "Donkey Kick",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/donkey-kick.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-fire-hydrant",
+      "source_id": "exercise-fire-hydrant",
+      "source": "workout-guide",
+      "name": "Fire Hydrant",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/fire-hydrant.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-clamshell",
+      "source_id": "exercise-clamshell",
+      "source": "workout-guide",
+      "name": "Clamshell",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/clamshell.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hip-airplane",
+      "source_id": "exercise-hip-airplane",
+      "source": "workout-guide",
+      "name": "Hip Airplane",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hip-airplane.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-side-lying-hip-abduction",
+      "source_id": "exercise-side-lying-hip-abduction",
+      "source": "workout-guide",
+      "name": "Side-Lying Hip Abduction",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/side-lying-hip-abduction.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-side-lying-leg-raise",
+      "source_id": "exercise-side-lying-leg-raise",
+      "source": "workout-guide",
+      "name": "Side-Lying Leg Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/side-lying-leg-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lying-hamstring-walkout",
+      "source_id": "exercise-lying-hamstring-walkout",
+      "source": "workout-guide",
+      "name": "Lying Hamstring Walkout",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lying-hamstring-walkout.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-towel-hamstring-curl",
+      "source_id": "exercise-towel-hamstring-curl",
+      "source": "workout-guide",
+      "name": "Towel Hamstring Curl",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/towel-hamstring-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-stability-ball-hamstring-curl",
+      "source_id": "exercise-stability-ball-hamstring-curl",
+      "source": "workout-guide",
+      "name": "Stability Ball Hamstring Curl",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/stability-ball-hamstring-curl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-glute-bridge",
+      "source_id": "exercise-banded-glute-bridge",
+      "source": "workout-guide",
+      "name": "Banded Glute Bridge",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-glute-bridge.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-hip-thrust",
+      "source_id": "exercise-banded-hip-thrust",
+      "source": "workout-guide",
+      "name": "Banded Hip Thrust",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-hip-thrust.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-frog-pump",
+      "source_id": "exercise-banded-frog-pump",
+      "source": "workout-guide",
+      "name": "Banded Frog Pump",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-frog-pump.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-clamshell",
+      "source_id": "exercise-banded-clamshell",
+      "source": "workout-guide",
+      "name": "Banded Clamshell",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-clamshell.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-lateral-walk",
+      "source_id": "exercise-banded-lateral-walk",
+      "source": "workout-guide",
+      "name": "Banded Lateral Walk",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-lateral-walk.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-monster-walk",
+      "source_id": "exercise-banded-monster-walk",
+      "source": "workout-guide",
+      "name": "Banded Monster Walk",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-monster-walk.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-squat",
+      "source_id": "exercise-banded-squat",
+      "source": "workout-guide",
+      "name": "Banded Squat",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-squat.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-donkey-kick",
+      "source_id": "exercise-banded-donkey-kick",
+      "source": "workout-guide",
+      "name": "Banded Donkey Kick",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-donkey-kick.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-fire-hydrant",
+      "source_id": "exercise-banded-fire-hydrant",
+      "source": "workout-guide",
+      "name": "Banded Fire Hydrant",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-fire-hydrant.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-kickback",
+      "source_id": "exercise-banded-kickback",
+      "source": "workout-guide",
+      "name": "Banded Kickback",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-kickback.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-standing-hip-abduction",
+      "source_id": "exercise-banded-standing-hip-abduction",
+      "source": "workout-guide",
+      "name": "Banded Standing Hip Abduction",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-standing-hip-abduction.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-seated-hip-abduction",
+      "source_id": "exercise-banded-seated-hip-abduction",
+      "source": "workout-guide",
+      "name": "Banded Seated Hip Abduction",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-seated-hip-abduction.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-band-pull-apart",
+      "source_id": "exercise-band-pull-apart",
+      "source": "workout-guide",
+      "name": "Band Pull-Apart",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/band-pull-apart.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-face-pull",
+      "source_id": "exercise-banded-face-pull",
+      "source": "workout-guide",
+      "name": "Banded Face Pull",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-face-pull.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-row",
+      "source_id": "exercise-banded-row",
+      "source": "workout-guide",
+      "name": "Banded Row",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-row.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-lat-pulldown",
+      "source_id": "exercise-banded-lat-pulldown",
+      "source": "workout-guide",
+      "name": "Banded Lat Pulldown",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-lat-pulldown.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-pallof-press",
+      "source_id": "exercise-banded-pallof-press",
+      "source": "workout-guide",
+      "name": "Banded Pallof Press",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-pallof-press.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-woodchop",
+      "source_id": "exercise-banded-woodchop",
+      "source": "workout-guide",
+      "name": "Banded Woodchop",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-woodchop.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-banded-dead-bug",
+      "source_id": "exercise-banded-dead-bug",
+      "source": "workout-guide",
+      "name": "Banded Dead Bug",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/banded-dead-bug.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hollow-body-hold",
+      "source_id": "exercise-hollow-body-hold",
+      "source": "workout-guide",
+      "name": "Hollow Body Hold",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hollow-body-hold.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hollow-rock",
+      "source_id": "exercise-hollow-rock",
+      "source": "workout-guide",
+      "name": "Hollow Rock",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hollow-rock.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-v-up",
+      "source_id": "exercise-v-up",
+      "source": "workout-guide",
+      "name": "V-Up",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/v-up.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-flutter-kick",
+      "source_id": "exercise-flutter-kick",
+      "source": "workout-guide",
+      "name": "Flutter Kick",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/flutter-kick.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lying-leg-raise",
+      "source_id": "exercise-lying-leg-raise",
+      "source": "workout-guide",
+      "name": "Lying Leg Raise",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lying-leg-raise.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-toe-touch",
+      "source_id": "exercise-toe-touch",
+      "source": "workout-guide",
+      "name": "Toe Touch",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/toe-touch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-heel-tap",
+      "source_id": "exercise-heel-tap",
+      "source": "workout-guide",
+      "name": "Heel Tap",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/heel-tap.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-plank-shoulder-tap",
+      "source_id": "exercise-plank-shoulder-tap",
+      "source": "workout-guide",
+      "name": "Plank Shoulder Tap",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/plank-shoulder-tap.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-plank-jack",
+      "source_id": "exercise-plank-jack",
+      "source": "workout-guide",
+      "name": "Plank Jack",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/plank-jack.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bear-plank",
+      "source_id": "exercise-bear-plank",
+      "source": "workout-guide",
+      "name": "Bear Plank",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bear-plank.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-bear-crawl",
+      "source_id": "exercise-bear-crawl",
+      "source": "workout-guide",
+      "name": "Bear Crawl",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/bear-crawl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-crab-walk",
+      "source_id": "exercise-crab-walk",
+      "source": "workout-guide",
+      "name": "Crab Walk",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/crab-walk.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-inchworm",
+      "source_id": "exercise-inchworm",
+      "source": "workout-guide",
+      "name": "Inchworm",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/inchworm.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-l-sit-hold",
+      "source_id": "exercise-l-sit-hold",
+      "source": "workout-guide",
+      "name": "L-Sit Hold",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/l-sit-hold.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-knee-tuck",
+      "source_id": "exercise-seated-knee-tuck",
+      "source": "workout-guide",
+      "name": "Seated Knee Tuck",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-knee-tuck.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-side-plank-hip-dip",
+      "source_id": "exercise-side-plank-hip-dip",
+      "source": "workout-guide",
+      "name": "Side Plank Hip Dip",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/side-plank-hip-dip.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-copenhagen-plank",
+      "source_id": "exercise-copenhagen-plank",
+      "source": "workout-guide",
+      "name": "Copenhagen Plank",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/copenhagen-plank.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-dragon-flag",
+      "source_id": "exercise-dragon-flag",
+      "source": "workout-guide",
+      "name": "Dragon Flag",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/dragon-flag.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-burpee",
+      "source_id": "exercise-burpee",
+      "source": "workout-guide",
+      "name": "Burpee",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/burpee.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-half-burpee",
+      "source_id": "exercise-half-burpee",
+      "source": "workout-guide",
+      "name": "Half Burpee",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/half-burpee.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-squat-thrust",
+      "source_id": "exercise-squat-thrust",
+      "source": "workout-guide",
+      "name": "Squat Thrust",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/squat-thrust.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-high-knees",
+      "source_id": "exercise-high-knees",
+      "source": "workout-guide",
+      "name": "High Knees",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/high-knees.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-jumping-jack",
+      "source_id": "exercise-jumping-jack",
+      "source": "workout-guide",
+      "name": "Jumping Jack",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/jumping-jack.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-skater-hop",
+      "source_id": "exercise-skater-hop",
+      "source": "workout-guide",
+      "name": "Skater Hop",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/skater-hop.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-lateral-shuffle",
+      "source_id": "exercise-lateral-shuffle",
+      "source": "workout-guide",
+      "name": "Lateral Shuffle",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/lateral-shuffle.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-fast-feet",
+      "source_id": "exercise-fast-feet",
+      "source": "workout-guide",
+      "name": "Fast Feet",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/fast-feet.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-sprawl",
+      "source_id": "exercise-sprawl",
+      "source": "workout-guide",
+      "name": "Sprawl",
+      "language": "en",
+      "exercise_type": "bodyweight_reps",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/sprawl.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seal-jack",
+      "source_id": "exercise-seal-jack",
+      "source": "workout-guide",
+      "name": "Seal Jack",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seal-jack.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cat-cow-stretch",
+      "source_id": "exercise-cat-cow-stretch",
+      "source": "workout-guide",
+      "name": "Cat-Cow Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cat-cow-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-arm-circles",
+      "source_id": "exercise-arm-circles",
+      "source": "workout-guide",
+      "name": "Arm Circles",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/arm-circles.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-worlds-greatest-stretch",
+      "source_id": "exercise-worlds-greatest-stretch",
+      "source": "workout-guide",
+      "name": "World's Greatest Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/worlds-greatest-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-leg-swings-stretch",
+      "source_id": "exercise-leg-swings-stretch",
+      "source": "workout-guide",
+      "name": "Leg Swings",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/leg-swings-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-torso-twist-stretch",
+      "source_id": "exercise-torso-twist-stretch",
+      "source": "workout-guide",
+      "name": "Torso Twists",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/torso-twist-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-doorway-chest-stretch",
+      "source_id": "exercise-doorway-chest-stretch",
+      "source": "workout-guide",
+      "name": "Doorway Chest Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/doorway-chest-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-childs-pose",
+      "source_id": "exercise-childs-pose",
+      "source": "workout-guide",
+      "name": "Child's Pose",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/childs-pose.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-kneeling-hip-flexor-stretch",
+      "source_id": "exercise-kneeling-hip-flexor-stretch",
+      "source": "workout-guide",
+      "name": "Kneeling Hip Flexor Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/kneeling-hip-flexor-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-hamstring-stretch",
+      "source_id": "exercise-hamstring-stretch",
+      "source": "workout-guide",
+      "name": "Hamstring Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/hamstring-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-standing-quad-stretch",
+      "source_id": "exercise-standing-quad-stretch",
+      "source": "workout-guide",
+      "name": "Standing Quad Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/standing-quad-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-seated-forward-fold-stretch",
+      "source_id": "exercise-seated-forward-fold-stretch",
+      "source": "workout-guide",
+      "name": "Seated Forward Fold",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/seated-forward-fold-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-cross-body-shoulder-stretch",
+      "source_id": "exercise-cross-body-shoulder-stretch",
+      "source": "workout-guide",
+      "name": "Cross-Body Shoulder Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/cross-body-shoulder-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-wall-calf-stretch",
+      "source_id": "exercise-wall-calf-stretch",
+      "source": "workout-guide",
+      "name": "Wall Calf Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/wall-calf-stretch.webp"
+        }
+      ]
+    },
+    {
+      "id": "workout-guide:exercise-butterfly-stretch",
+      "source_id": "exercise-butterfly-stretch",
+      "source": "workout-guide",
+      "name": "Butterfly Stretch",
+      "language": "en",
+      "exercise_type": "duration",
+      "animations": [
+        {
+          "variant": "original",
+          "path": "animations/workout-guide/butterfly-stretch.webp"
+        }
+      ]
+    }
+  ]
+}
