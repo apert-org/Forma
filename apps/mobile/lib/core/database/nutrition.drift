@@ -1,0 +1,100 @@
+CREATE TABLE nutrition_products (
+  id TEXT NOT NULL PRIMARY KEY,
+  payload TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT
+);
+
+CREATE TABLE nutrition_favorites (
+  id TEXT NOT NULL PRIMARY KEY,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT,
+  FOREIGN KEY (id) REFERENCES nutrition_products(id) ON DELETE CASCADE
+);
+
+CREATE TABLE nutrition_recent (
+  product_id TEXT NOT NULL PRIMARY KEY,
+  position INTEGER NOT NULL CHECK (position > 0),
+  FOREIGN KEY (product_id) REFERENCES nutrition_products(id) ON DELETE CASCADE
+);
+
+CREATE TABLE nutrition_diary_entries (
+  id TEXT NOT NULL PRIMARY KEY,
+  diary_date TEXT NOT NULL,
+  zone_id TEXT NOT NULL,
+  offset_minutes INTEGER NOT NULL,
+  meal TEXT NOT NULL,
+  product_id TEXT,
+  recipe_id TEXT,
+  name_snapshot TEXT NOT NULL,
+  grams REAL NOT NULL CHECK (grams > 0),
+  portion_name TEXT,
+  energy_kcal REAL,
+  protein_g REAL,
+  fat_g REAL,
+  carbs_g REAL,
+  completeness INTEGER NOT NULL DEFAULT 1,
+  note TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT
+);
+
+CREATE INDEX nutrition_diary_day_idx ON nutrition_diary_entries(diary_date);
+
+CREATE TABLE nutrition_water_entries (
+  id TEXT NOT NULL PRIMARY KEY,
+  diary_date TEXT NOT NULL,
+  zone_id TEXT NOT NULL,
+  offset_minutes INTEGER NOT NULL,
+  volume_ml INTEGER NOT NULL CHECK (volume_ml > 0),
+  recorded_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT
+);
+
+CREATE INDEX nutrition_water_day_idx ON nutrition_water_entries(diary_date);
+
+CREATE TABLE nutrition_targets (
+  id TEXT NOT NULL PRIMARY KEY,
+  effective_from TEXT NOT NULL,
+  effective_to TEXT,
+  energy_kcal REAL NOT NULL,
+  protein_g REAL NOT NULL,
+  fat_g REAL NOT NULL,
+  carbs_g REAL NOT NULL,
+  water_ml INTEGER NOT NULL,
+  source TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT
+);
+
+CREATE TABLE nutrition_recipes (
+  id TEXT NOT NULL PRIMARY KEY,
+  title TEXT NOT NULL,
+  ingredients_payload TEXT NOT NULL,
+  yield_grams REAL,
+  yield_portions INTEGER,
+  energy_kcal_per_100g REAL,
+  protein_g_per_100g REAL,
+  fat_g_per_100g REAL,
+  carbs_g_per_100g REAL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  local_revision INTEGER NOT NULL DEFAULT 0,
+  deleted_at TEXT
+);
+
+-- Local attachments are deliberately excluded from portable diary archives.
+CREATE TABLE nutrition_product_photos (
+  product_id TEXT NOT NULL PRIMARY KEY,
+  bytes BLOB NOT NULL CHECK (length(bytes) <= 2097152),
+  FOREIGN KEY (product_id) REFERENCES nutrition_products(id) ON DELETE CASCADE
+);
