@@ -1,0 +1,44 @@
+# IDE and agent state
+.agents/
+.codex/
+.idea/
+.vscode/
+.fvm/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment and signing secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+key.properties
+key-*.properties
+
+# Flutter and Dart build artifacts
+**/.dart_tool/
+**/build/
+**/coverage/
+!apps/mobile/pubspec.lock
+
+# Local caches, databases, and scratch files
+.cache/
+tmp/
+data/local/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Local Python tooling
+.venv/
+**/__pycache__/
+*.pyc
+
+# Generated Flutter golden mismatch images
+**/test/**/failures/

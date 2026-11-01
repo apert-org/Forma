@@ -1,0 +1,10 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 catalog manifest mistaken for a Sumo Logic credential"
+condition = "AND"
+paths = ['''^data/exercises/checksums\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"[^"]+": "[0-9a-f]{64}",?\s*$''']
+targetRules = ["sumologic-access-token"]
