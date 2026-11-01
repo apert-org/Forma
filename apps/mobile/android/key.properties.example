@@ -1,0 +1,8 @@
+# Example Android release signing configuration.
+# Copy this file to key.properties and fill in your real keystore values.
+# key.properties is gitignored and must never be committed to the repository.
+
+keyAlias=forma-release
+keyPassword=YOUR_KEY_PASSWORD
+storePassword=YOUR_STORE_PASSWORD
+storeFile=../upload-keystore.jks
