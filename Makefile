@@ -1,55 +1,50 @@
-.PHONY: help setup tools-setup toolchain-check mobile-deps-check docs-check format format-check analyze catalog-check mobile-test check mobile-run
+.PHONY: help setup tools-setup docs-check format format-check analyze test catalog-check check run
 
 PYTHON ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
 
 help:
 	@echo "setup             Install locked Flutter and Python tools"
 	@echo "tools-setup       Create .venv and install pinned Python dependencies"
-	@echo "toolchain-check   Verify pinned Python, Flutter, Dart, and app versions"
-	@echo "mobile-deps-check Verify locked Flutter packages offline"
 	@echo "docs-check        Verify local Markdown links and heading anchors"
 	@echo "format            Format Dart source files"
 	@echo "format-check      Check Dart formatting without modifying files"
 	@echo "analyze           Run Flutter static analysis"
+	@echo "test              Run Flutter unit and widget tests"
 	@echo "catalog-check     Verify exercise catalog sources, builder, and tests"
-	@echo "mobile-test       Run Flutter unit and widget tests"
-	@echo "check             Run full verification (toolchain, docs, format, analyze, tests, catalog)"
-	@echo "mobile-run        Run the Flutter app on a selected device"
+	@echo "check             Run full verification (docs, format, deps, analyze, tests, catalog)"
+	@echo "run               Run the Flutter app on a selected device"
 
-setup: toolchain-check tools-setup
-	cd apps/mobile && flutter pub get --enforce-lockfile
+setup: tools-setup
+	flutter pub get --enforce-lockfile
 
 tools-setup:
 	python3 -m venv .venv
 	.venv/bin/python -m pip install -r tools/requirements.txt
 
-toolchain-check:
-	$(PYTHON) tools/check_toolchain.py
-
-mobile-deps-check: toolchain-check
-	cd apps/mobile && flutter pub get --offline --enforce-lockfile
-
 docs-check:
 	$(PYTHON) tools/check_docs.py
 
 format:
-	dart format apps/mobile/lib apps/mobile/test apps/mobile/integration_test
+	dart format lib test
 
 format-check:
-	dart format --output=none --set-exit-if-changed apps/mobile/lib apps/mobile/test apps/mobile/integration_test
+	dart format --output=none --set-exit-if-changed lib test
 
-analyze: mobile-deps-check
-	cd apps/mobile && flutter analyze --no-pub
+analyze:
+	flutter analyze --no-pub
+
+test:
+	flutter test --no-pub --concurrency=1
 
 catalog-check:
-	$(PYTHON) tools/prepare_exercise_catalog.py --verify
-	$(PYTHON) tools/build_mobile_catalog.py --check
+	$(PYTHON) tools/build_exercises.py --check
 	$(PYTHON) -m unittest discover -s tools/catalog_tests -p 'test_*.py' -v
 
-mobile-test: mobile-deps-check
-	cd apps/mobile && flutter test --no-pub --concurrency=1
+check: docs-check format-check
+	flutter pub get --offline --enforce-lockfile
+	flutter analyze --no-pub
+	flutter test --no-pub --concurrency=1
+	$(MAKE) catalog-check
 
-check: toolchain-check docs-check format-check analyze mobile-test catalog-check
-
-mobile-run:
-	cd apps/mobile && flutter run
+run:
+	flutter run

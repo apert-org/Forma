@@ -1,17 +1,25 @@
-# IDE and agent state
+# IDE, editor, and agent state
 .agents/
+.aws/
 .codex/
+.design-review/
 .idea/
 .vscode/
 .fvm/
+.atom/
+.history
+.svn/
 *.iml
+*.ipr
+*.iws
+*.swp
 .DS_Store
 Thumbs.db
 
-# Environment and signing secrets
+# Environment, local infrastructure, and signing secrets
 .env
 .env.*
-!.env.example
+infra/
 *.keystore
 *.jks
 *.p12
@@ -19,16 +27,32 @@ Thumbs.db
 key.properties
 key-*.properties
 
-# Flutter and Dart build artifacts
-**/.dart_tool/
-**/build/
-**/coverage/
-!apps/mobile/pubspec.lock
+# Flutter, Dart, and native build artifacts
+*.class
+*.log
+.build/
+.buildlog/
+.swiftpm/
+migrate_working_dir/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+!pubspec.lock
+app.*.symbols
+app.*.map.json
+/android/app/debug
+/android/app/profile
+/android/app/release
+.widget_preview/
 
 # Local caches, databases, and scratch files
 .cache/
 tmp/
-data/local/
 *.sqlite
 *.sqlite3
 *.db
