@@ -43,7 +43,7 @@ def anchors(path):
 
 def main():
     names = subprocess.check_output(
-        ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z", "--", "*.md"],
+        ["git", "ls-files", "--cached", "-z", "--", "*.md"],
         cwd=ROOT,
     ).decode().split("\0")
     errors = []

@@ -1,41 +1,136 @@
-# Forma
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/logo-light.svg">
+    <img src="docs/assets/logo-light.svg" alt="Forma logo" width="88" height="88">
+  </picture>
+</p>
 
-Forma is an open-source, offline-first workout, nutrition, and progress tracker built with Flutter and licensed under [GPL-3.0](LICENSE).
+<h1 align="center">Forma</h1>
 
-All diaries live locally on your device in SQLite (Drift) with zero accounts, zero telemetry servers, and full JSON backup export and import. An optional bring-your-own-key (BYOK) AI assistant connects directly from your device to the provider you choose.
+<p align="center">
+  <sub>by <a href="https://github.com/apert-org">Apert</a></sub>
+</p>
 
-## Key features
+<p align="center">
+  <strong>A private, offline-first workout, nutrition, and progress tracker that lives completely on your phone.</strong>
+</p>
 
-- **Local-first diaries** — Workouts, nutrition, water intake, body weight, and measurements in a single local profile. Everything works offline out of the box.
-- **Workouts & exercise catalog** — Build multi-day programs, run active workouts with rest timers, and search the bundled offline exercise catalog with technique instructions and common errors.
-- **Nutrition & progress** — Keep a personal food and recipe library, set daily targets, distinguish unknown values from zeros, and track training volume and estimated 1RM progression.
-- **JSON backup & restore** — Export and import versioned JSON backups locally while preserving record IDs and unknown (`null`) values.
-- **Optional BYOK AI Assistant** — Configure your own provider key in `/settings/ai` for **DeepSeek**, **OpenAI**, **OpenRouter**, **Ollama**, or any **OpenAI-compatible** endpoint. Includes confirmation previews before modifying diary data, optional photo nutrition estimates, device-local voice input, and client-side web food search (DeepSeek Search with Open Food Facts fallback).
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-5EA58C.svg" alt="License: GPL-3.0"></a>
+  <a href="https://github.com/apert-org/Forma/actions/workflows/ci.yml"><img src="https://github.com/apert-org/Forma/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <img src="https://img.shields.io/badge/built%20with-Flutter-54C5F8.svg?logo=flutter&logoColor=white" alt="Built with Flutter">
+  <img src="https://img.shields.io/badge/offline--first-100%25-3A3A40.svg" alt="100% Offline-First">
+  <img src="https://img.shields.io/badge/no%20account-zero%20tracking-3A3A40.svg" alt="No Account, Zero Tracking">
+</p>
 
-## Quick start
+Forma brings workouts, nutrition, water intake, and body progress together in one private app. Everything is stored locally on your device with no sign-up, no subscription, no ads, and no tracking servers. If you want help logging meals or building a routine, you can optionally connect your own AI provider.
 
-See [Development setup](docs/development/SETUP.md) for required SDK versions and verification commands.
+<p align="center">
+  <img src="docs/assets/hero-banner.png" alt="Forma dark-mode preview featuring the Bench Press exercise detail, Today overview, and Progress tracker" width="100%">
+</p>
+
+<details>
+<summary><strong>Explore more screens</strong> — Nutrition Diary, BYOK AI Assistant, Profile &amp; Light Theme</summary>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="docs/assets/screenshots/nutrition.png" alt="Forma Nutrition diary screen showing daily calories and meals" width="195"><br>
+      <strong>Nutrition Diary</strong><br>
+      <sub>Macro ring &amp; meal log</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/assets/screenshots/assistant.png" alt="Forma optional bring-your-own-key AI assistant settings with DeepSeek, OpenRouter, and Custom presets" width="195"><br>
+      <strong>BYOK AI Assistant</strong><br>
+      <sub>DeepSeek, OpenRouter &amp; Custom</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/assets/screenshots/profile.png" alt="Forma Profile screen with compact 2x2 summary grid" width="195"><br>
+      <strong>Profile</strong><br>
+      <sub>Quick stats &amp; goals</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/assets/screenshots/light_today.png" alt="Forma Today overview screen in light mode" width="195"><br>
+      <strong>Light Theme</strong><br>
+      <sub>Light &amp; dark modes</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+## What You Can Do
+
+### Workouts & 302 Offline Exercises
+- Build custom multi-day training programs (like Push / Pull / Legs or Full Body) or start a quick workout anytime.
+- Follow active sessions with live set logging, automatic rest timers, sound/vibration alerts, and haptics.
+- Browse **302 built-in illustrated exercises** completely offline, with animations, target muscles, step-by-step technique cues, and common mistakes.
+- Create your own custom exercises when you need something outside the catalog.
+
+### Nutrition & Water Diary
+- Maintain a **personal food library** with custom portions (bowls, scoops, fillets, and grams) and track daily calories, protein, fat, carbs, and water intake.
+- Unknown nutrition values stay blank instead of defaulting to zero, so incomplete entries are clearly marked.
+- Edit your daily calorie, macro, and hydration targets anytime without rewriting past history.
+
+### Progress & Strength Analytics
+- Track body weight and measurements (waist, chest, hips, or custom metrics) over time, with charts that show real gaps instead of fabricating missing days.
+- Follow your monthly training volume, calorie log, **workout consistency calendar**, estimated **1RM personal records**, and an interactive **muscle map** (front & back, 7-day & 30-day views).
+
+### Full Ownership & Local Backups
+- Everything is stored locally on your device and works completely offline.
+- Export and restore **JSON backups** as files or via copy/paste without overwriting existing records.
+- Copy a privacy-safe diagnostic log from Settings if you need to report a bug.
+
+### Optional AI Assistant (Bring Your Own Key)
+- Forma works 100% without AI. If you choose to enable it in **Settings → AI Assistant**, the app connects **directly from your phone** to **DeepSeek** *(recommended — native web food search and photo food recognition)*, **OpenRouter**, or **Custom** *(any OpenAI-compatible API)*.
+- Estimate meals from a **photo** (with explicit confirmation before anything is sent), dictate notes using your phone's built-in **voice input** (it only fills the text box so you can edit before sending), or look up packaged foods via **web food search** (DeepSeek Search with automatic **Open Food Facts** fallback).
+- Changes to your diary always show a clear, **editable confirmation preview** before anything is saved. API keys stay strictly inside your device's secure storage and are never included in backups or logs.
+
+## Getting Started
+
+### Install the App (For Everyone)
+1. **Android:** Open the [GitHub Releases](https://github.com/apert-org/Forma/releases) page on your phone and download the latest `.apk` file.
+2. Tap the downloaded file and allow installation from your browser or file manager if Android asks.
+3. Open **Forma** and start tracking right away — no account required.
+
+> **iOS:** Prebuilt App Store releases are not available yet, so iPhone users can currently build and install Forma from source using Xcode on a Mac.
+
+### Build from Source (For Developers)
+See [CONTRIBUTING.md](CONTRIBUTING.md) for pinned SDK versions and contributor workflow.
 
 ```sh
-make setup
-cd apps/mobile && flutter run
+git clone https://github.com/apert-org/Forma.git
+cd Forma
+flutter pub get
+flutter run
+```
+
+To build a release APK or run the full verification suite:
+
+```sh
+flutter build apk --release
+make check
 ```
 
 ## Documentation
 
-| Section | Location |
+| Document | Description |
 | --- | --- |
-| Mobile app | [apps/mobile](apps/mobile), [Product](docs/product.md), [Design](docs/design.md) |
-| Architecture & data | [Architecture](docs/architecture.md), [Drift database](apps/mobile/lib/core/database) |
-| Development | [Setup & checks](docs/development/SETUP.md), [Contributing](CONTRIBUTING.md), [AGENTS.md](AGENTS.md) |
-| Exercise catalog | [Sources, verification, and licenses](data/exercises/README.md) |
-| License | [GNU General Public License v3.0](LICENSE) |
+| [Architecture](docs/architecture.md) | Local SQLite schema, backup format, BYOK AI design & diagnostics |
+| [Design System](docs/design.md) | Visual language, themes, motion & accessibility guidelines |
+| [Exercise Catalog](data/exercises/README.md) | Exercise sources, build verification & third-party licenses |
+| [Contributing](CONTRIBUTING.md) | Setup, formatting, testing & pull request workflow |
+| [License](LICENSE) | GNU General Public License v3.0 |
 
-## Attribution
+## Attributions
 
 - **Exercise catalog & illustrations** — Derived from the [Workout Guide / Everkinetic](docs/legal/third-party/exercises/workout-guide/ATTRIBUTION.md) dataset under Creative Commons Attribution-ShareAlike (see [LICENSES.md](docs/legal/third-party/exercises/workout-guide/LICENSES.md)).
-- **Typography** — [Onest](apps/mobile/assets/fonts/OFL.txt) font licensed under the SIL Open Font License 1.1.
+- **Icons** — Bundled [Solar Icons](docs/legal/third-party/icons/solar/ATTRIBUTION.md) by 480 Design under Creative Commons Attribution 4.0 (CC BY 4.0).
+- **Typography** — [Onest](assets/fonts/OFL.txt) font family licensed under the SIL Open Font License 1.1.
 
 ## License
 
-Copyright (C) 2026 Forma contributors. Released under the [GNU General Public License v3.0](LICENSE).
+Crafted by [Apert](https://github.com/apert-org) · Copyright (C) 2026 Forma contributors · Released under the [GNU General Public License v3.0](LICENSE).
