@@ -168,9 +168,9 @@ void main() {
   }
 
   testWidgets(
-    'syncs saved light and dark themes to dev.forma/theme channel without premature system overwrite',
+    'syncs saved light and dark themes to app.apert.forma/theme channel without premature system overwrite',
     (tester) async {
-      const channel = MethodChannel('dev.forma/theme');
+      const channel = MethodChannel('app.apert.forma/theme');
       final recordedModes = <String?>[];
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
           .setMockMethodCallHandler(channel, (call) async {

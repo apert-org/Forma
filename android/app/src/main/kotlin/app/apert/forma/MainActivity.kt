@@ -1,4 +1,4 @@
-package dev.forma.forma
+package app.apert.forma
 
 import android.Manifest
 import android.app.UiModeManager
@@ -40,7 +40,7 @@ class MainActivity : FlutterFragmentActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "dev.forma/workout")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "app.apert.forma/workout")
             .setMethodCallHandler { call, result ->
                 try {
                     when (call.method) {
@@ -93,12 +93,12 @@ class MainActivity : FlutterFragmentActivity() {
                     result.error("workout_device", "Device operation unavailable", null)
                 }
             }
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "dev.forma/time")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "app.apert.forma/time")
             .setMethodCallHandler { call, result ->
                 if (call.method == "zoneId") result.success(TimeZone.getDefault().id)
                 else result.notImplemented()
             }
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "dev.forma/theme")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "app.apert.forma/theme")
             .setMethodCallHandler { call, result ->
                 if (call.method == "setTheme") {
                     try {

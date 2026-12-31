@@ -37,7 +37,7 @@ void main() {
   setUpAll(() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(
-          const MethodChannel('dev.forma/workout'),
+          const MethodChannel('app.apert.forma/workout'),
           (call) async => switch (call.method) {
             'sample' => {
               'utc_ms': baseTime.utcMs,

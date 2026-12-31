@@ -5,7 +5,7 @@ import '../domain/workout_plan.dart';
 import 'workout_provider.dart';
 
 class WorkoutDevice {
-  static const channel = MethodChannel('dev.forma/workout');
+  static const channel = MethodChannel('app.apert.forma/workout');
   Future<DeviceTime> sample() async {
     final data = await channel.invokeMapMethod<String, dynamic>('sample');
     if (data == null) throw StateError('Device clock unavailable');

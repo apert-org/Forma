@@ -15,7 +15,7 @@ if (hasKeystore) {
 }
 
 android {
-    namespace = "dev.forma.forma"
+    namespace = "app.apert.forma"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -25,7 +25,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.forma.forma"
+        applicationId = "app.apert.forma"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

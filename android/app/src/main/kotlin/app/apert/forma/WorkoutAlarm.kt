@@ -1,4 +1,4 @@
-package dev.forma.forma
+package app.apert.forma
 
 import android.Manifest
 import android.app.AlarmManager

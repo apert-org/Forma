@@ -29,7 +29,7 @@ import Darwin
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
     guard let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "FormaTime") else { return }
-    let workout = FlutterMethodChannel(name: "dev.forma/workout", binaryMessenger: registrar.messenger())
+    let workout = FlutterMethodChannel(name: "app.apert.forma/workout", binaryMessenger: registrar.messenger())
     workout.setMethodCallHandler { call, result in
       let center = UNUserNotificationCenter.current()
       switch call.method {
@@ -96,12 +96,12 @@ import Darwin
       default: result(FlutterMethodNotImplemented)
       }
     }
-    let channel = FlutterMethodChannel(name: "dev.forma/time", binaryMessenger: registrar.messenger())
+    let channel = FlutterMethodChannel(name: "app.apert.forma/time", binaryMessenger: registrar.messenger())
     channel.setMethodCallHandler { call, result in
       if call.method == "zoneId" { result(TimeZone.current.identifier) }
       else { result(FlutterMethodNotImplemented) }
     }
-    let theme = FlutterMethodChannel(name: "dev.forma/theme", binaryMessenger: registrar.messenger())
+    let theme = FlutterMethodChannel(name: "app.apert.forma/theme", binaryMessenger: registrar.messenger())
     theme.setMethodCallHandler { [weak self] call, result in
       guard call.method == "setTheme",
             let args = call.arguments as? [String: Any],

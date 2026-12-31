@@ -42,7 +42,7 @@ final workoutDeviceStateProvider = StreamProvider.autoDispose
 
 final deviceZoneProvider = Provider<Future<String> Function()>(
   (ref) => () async {
-    final zone = await const MethodChannel('dev.forma/time')
+    final zone = await const MethodChannel('app.apert.forma/time')
         .invokeMethod<String>('zoneId');
     if (zone == null || zone.isEmpty) {
       throw StateError('Device zone unavailable');

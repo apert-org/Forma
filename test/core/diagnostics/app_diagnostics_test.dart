@@ -17,7 +17,7 @@ void main() {
         'url=https://api.example.com/v1?api_key=my_secret_123&token=tok_456 '
         'mac=/Users/alice/Documents/forma.sqlite '
         'linux=/home/bob/data '
-        'android=/data/user/0/dev.forma/databases '
+        'android=/data/user/0/app.apert.forma/databases '
         'hex=${'a' * 48}\nnewline',
       );
       expect(sanitized, isNot(contains('user@example.com')));
@@ -30,7 +30,7 @@ void main() {
       expect(sanitized, isNot(contains('tok_456')));
       expect(sanitized, isNot(contains('/Users/alice')));
       expect(sanitized, isNot(contains('/home/bob')));
-      expect(sanitized, isNot(contains('/data/user/0/dev.forma')));
+      expect(sanitized, isNot(contains('/data/user/0/app.apert.forma')));
       expect(sanitized, isNot(contains('a' * 40)));
       expect(sanitized, isNot(contains('\n')));
       expect(sanitized, contains('[redacted-email]'));

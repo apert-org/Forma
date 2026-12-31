@@ -121,7 +121,7 @@ class _LoadedFormaApp extends ConsumerStatefulWidget {
 }
 
 class _LoadedFormaAppState extends ConsumerState<_LoadedFormaApp> {
-  static const _platformThemeChannel = MethodChannel('dev.forma/theme');
+  static const _platformThemeChannel = MethodChannel('app.apert.forma/theme');
 
   bool _themeReady = false;
   bool _firstFrameNotified = false;
